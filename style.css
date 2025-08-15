@@ -1,0 +1,233 @@
+body {
+
+    margin:0;
+
+    background:black;
+
+    color:white;
+
+    font-family: Arial, sans-serif;
+
+}
+
+header {
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:10px;
+
+    background:black;
+
+    z-index:1000;
+
+}
+
+#search {
+
+    width:200px;
+
+    padding:5px;
+
+}
+
+footer {
+
+    position:fixed;
+
+    bottom:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:10px;
+
+    background:black;
+
+}
+
+.video-container, .user-video-container {
+
+    position:relative;
+
+    width:100%;
+
+    height:80vh;
+
+    margin-top:60px;
+
+    margin-bottom:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+video {
+
+    max-height:100%;
+
+    max-width:100%;
+
+}
+
+.video-overlay, .user-video-container .video-overlay {
+
+    position:absolute;
+
+    right:10px;
+
+    bottom:10px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.video-overlay button {
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
+
+.comment-display p {
+
+    margin: 2px 0;
+
+    font-size: 14px;
+
+    color: white;
+
+}
+
+.modal {
+
+    display:block;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.8);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:2000;
+
+}
+
+.modal-content {
+
+    background:#111;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+}
+
+.modal-content input {
+
+    display:block;
+
+    width:80%;
+
+    margin:10px auto;
+
+    padding:8px;
+
+    border-radius:5px;
+
+    border:none;
+
+}
+
+.modal-content button {
+
+    width:50%;
+
+    margin:10px auto;
+
+    padding:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+#toggleAuth span {
+
+    color:gold;
+
+    cursor:pointer;
+
+}
+
+.pause-overlay {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: 60px;
+
+    color: rgba(255,255,255,0.8);
+
+    pointer-events: none;
+
+    display: none;
+
+    text-shadow: 0 0 10px black;
+
+}
+
+.video-overlay button.skip-btn {
+
+    font-size:24px;
+
+    color:white;
+
+}

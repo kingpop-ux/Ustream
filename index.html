@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>UStreem</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h1>UStreem</h1>
+
+        <input type="text" id="search" placeholder="Search users or videos...">
+
+    </header>
+
+    <!-- Video Feed -->
+
+    <main id="feed"></main>
+
+    <!-- Footer with buttons like TikTok -->
+
+    <footer>
+
+        <button id="videoUploadBtn"><i class="bi bi-cloud-arrow-up"></i></button>
+
+        <input type="file" id="videoUpload" accept="video/*" style="display:none">
+
+        <button id="startRecording"><i class="bi bi-camera-video"></i></button>
+
+        <button id="stopRecording" disabled><i class="bi bi-stop-circle"></i></button>
+
+        <button id="premiumBtn"><i class="bi bi-gem"></i></button>
+
+        <span id="credits">UStreem created by Nathan Sedem Ativie</span>
+
+    </footer>
+
+    <!-- Profile Modal -->
+
+    <div id="profileModal" class="modal">
+
+        <div class="modal-content">
+
+            <span id="closeProfile">&times;</span>
+
+            <h2 id="profileName"></h2>
+
+            <p>Followers: <span id="followerCount">0</span></p>
+
+            <div id="userVideos"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Auth Modal -->
+
+    <div id="authModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2 id="authTitle">Sign In</h2>
+
+            <input type="text" id="usernameInput" placeholder="Username">
+
+            <input type="password" id="passwordInput" placeholder="Password">
+
+            <button id="authBtn">Sign In</button>
+
+            <p id="toggleAuth">Don't have an account? <span id="switchAuth">Sign Up</span></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
